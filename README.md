@@ -2,6 +2,8 @@
 
 Codec_Tactics is an early-stage C# MonoGame project for a turn-based network tactics game.
 
+[Requirements](#requirements) · [Play a mission](#play-mission) · [Validate the project](#validate)
+
 The player builds a growing 2D network. Each expansion opens useful paths, but poor choices can expose routes for enemy corruption. Layer topology and a cube-inspired layer readout are now visible in the MonoGame frontend, while active gameplay rules remain graph-based and focused.
 
 This repository is currently at Milestone 8: visual identity redesign. It contains a deterministic core loop in pure C# plus a MonoGame frontend that renders generated missions as a fiber-lattice infrastructure: bundled signal routes, shape-first junction silhouettes, corruption fractures, diagnostic rail UI, reactive lighting, camera inertia, synthesized network audio, explicit layer topology metadata, layer focus navigation, layer-specific risk modifiers, a code-drawn layer cube readout, persisted seed history, local profile progression, authored campaign arc scaffolding over generated missions, branch-aware Operations presentation, and local three-slot save/load. It still intentionally avoids campaign cinematics, cloud sync, full cube-face gameplay, and new player mechanics.
