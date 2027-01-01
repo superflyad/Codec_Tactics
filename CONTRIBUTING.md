@@ -13,6 +13,8 @@ Codec_Tactics is intentionally small at this stage. Prefer focused changes that 
 
 ## Testing
 
+GitHub Actions runs the same validation script on Windows for pull requests and pushes to `main`. Review the Validation workflow result before merging.
+
 Tests should be deterministic and runnable from a clean checkout. Prefer pure C# tests for domain logic. frontend-specific behavior should be isolated so future editor or scene tests can be added without making the whole suite fragile.
 
 ## Documentation
